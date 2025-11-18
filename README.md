@@ -17,7 +17,7 @@ This infrastructure follows real-world DevOps architecture used in production.
 
 ## 🏗️ Architecture Diagram
 
-              ```
+           
                                                ┌───────────────────────────────┐
                                                │           Internet            │
                                                └───────────────┬───────────────┘
@@ -39,7 +39,7 @@ This infrastructure follows real-world DevOps architecture used in production.
               │          Private Subnet (AZ1)      │
               │     EC2 App Server (No Public IP)  │
               └────────────────────────────────────┘
-```
+
 
 ---
 
