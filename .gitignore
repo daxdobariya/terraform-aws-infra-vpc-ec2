@@ -1,0 +1,32 @@
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+
+# Terraform plan files
+*.tfplan
+
+# Local .terraform directory
+.terraform/
+.terraform.lock.hcl
+
+# Sensitive variable files
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+
+# SSH keys
+*.pem
+*.key
+*.pub
+mykey
+mykey.pub
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
